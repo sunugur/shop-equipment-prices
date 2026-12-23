@@ -41,6 +41,7 @@ The median moves when the list of models changes; use the index to measure price
 ## License and citation
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Source: Workshop Prices, https://workshopprices.com/price-index/
+DOI (all versions): https://doi.org/10.5281/zenodo.25557674
 
 Workshop Prices is an independent price comparison site. It earns affiliate commissions from some of the stores it lists; they do
 not affect the data.
