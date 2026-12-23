@@ -1,7 +1,7 @@
 # US shop equipment prices: daily index and category prices
 
 Daily online prices of shop equipment sold in the US (welders, air compressors, hydraulic presses, jacks, hoists and more),
-summarized by category. Series: 2026-11-29 to 2026-12-21, 15 categories. Updated weekly.
+summarized by category. Series: 2026-11-29 to 2026-12-22, 15 categories. Updated weekly.
 
 Live index, charts by category and the method: https://workshopprices.com/price-index/
 
@@ -14,16 +14,16 @@ moves by the geometric mean of those changes. Models entering or leaving the lis
 **category_prices_daily.csv**: `date`, `category`, `models` (number of models priced that day), `lowest_usd`, `median_usd`.
 The median moves when the list of models changes; use the index to measure price change.
 
-| Category | Key | Index on 2026-12-21 |
+| Category | Key | Index on 2026-12-22 |
 |---|---|---|
 | Air compressors | `air-compressors` | 102.3 |
-| Hydraulic bottle jacks | `bottle-jacks` | 105.8 |
+| Hydraulic bottle jacks | `bottle-jacks` | 106.4 |
 | Car lifts | `car-lifts` | 102.9 |
 | Manual chain hoists | `chain-hoists` | 102.9 |
 | Electric hoists | `electric-hoists` | 101.5 |
 | Floor jacks | `floor-jacks` | 110.1 |
 | Portable generators | `generators` | 102.9 |
-| Ice makers | `ice-makers` | 110.0 |
+| Ice makers | `ice-makers` | 109.8 |
 | Hydraulic lift tables | `lift-tables` | 106.5 |
 | Motorcycle and ATV lifts | `motorcycle-lifts` | 109.7 |
 | Oscillating tool blades | `oscillating-tool-blades` | 103.9 |

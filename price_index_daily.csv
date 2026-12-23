@@ -22,6 +22,7 @@ date,category,index
 2026-12-19,all,105.1
 2026-12-20,all,105.1
 2026-12-21,all,105.1
+2026-12-22,all,105.1
 2026-11-29,air-compressors,100.0
 2026-11-30,air-compressors,100.0
 2026-12-01,air-compressors,101.5
@@ -45,6 +46,7 @@ date,category,index
 2026-12-19,air-compressors,102.3
 2026-12-20,air-compressors,102.3
 2026-12-21,air-compressors,102.3
+2026-12-22,air-compressors,102.3
 2026-11-29,bottle-jacks,100.0
 2026-11-30,bottle-jacks,100.0
 2026-12-01,bottle-jacks,99.4
@@ -68,6 +70,7 @@ date,category,index
 2026-12-19,bottle-jacks,105.8
 2026-12-20,bottle-jacks,105.8
 2026-12-21,bottle-jacks,105.8
+2026-12-22,bottle-jacks,106.4
 2026-11-29,car-lifts,100.0
 2026-11-30,car-lifts,100.0
 2026-12-01,car-lifts,100.0
@@ -91,6 +94,7 @@ date,category,index
 2026-12-19,car-lifts,102.9
 2026-12-20,car-lifts,102.9
 2026-12-21,car-lifts,102.9
+2026-12-22,car-lifts,102.9
 2026-11-29,chain-hoists,100.0
 2026-11-30,chain-hoists,100.0
 2026-12-01,chain-hoists,100.0
@@ -114,6 +118,7 @@ date,category,index
 2026-12-19,chain-hoists,102.9
 2026-12-20,chain-hoists,102.9
 2026-12-21,chain-hoists,102.9
+2026-12-22,chain-hoists,102.9
 2026-11-29,electric-hoists,100.0
 2026-11-30,electric-hoists,100.0
 2026-12-01,electric-hoists,100.0
@@ -137,6 +142,7 @@ date,category,index
 2026-12-19,electric-hoists,101.5
 2026-12-20,electric-hoists,101.5
 2026-12-21,electric-hoists,101.5
+2026-12-22,electric-hoists,101.5
 2026-11-29,floor-jacks,100.0
 2026-11-30,floor-jacks,100.0
 2026-12-01,floor-jacks,101.4
@@ -160,6 +166,7 @@ date,category,index
 2026-12-19,floor-jacks,110.1
 2026-12-20,floor-jacks,110.1
 2026-12-21,floor-jacks,110.1
+2026-12-22,floor-jacks,110.1
 2026-11-29,generators,100.0
 2026-11-30,generators,100.0
 2026-12-01,generators,100.0
@@ -183,6 +190,7 @@ date,category,index
 2026-12-19,generators,102.9
 2026-12-20,generators,102.9
 2026-12-21,generators,102.9
+2026-12-22,generators,102.9
 2026-11-29,ice-makers,100.0
 2026-11-30,ice-makers,100.0
 2026-12-01,ice-makers,107.7
@@ -206,6 +214,7 @@ date,category,index
 2026-12-19,ice-makers,110.0
 2026-12-20,ice-makers,110.0
 2026-12-21,ice-makers,110.0
+2026-12-22,ice-makers,109.8
 2026-11-29,lift-tables,100.0
 2026-11-30,lift-tables,100.0
 2026-12-01,lift-tables,100.0
@@ -229,6 +238,7 @@ date,category,index
 2026-12-19,lift-tables,106.5
 2026-12-20,lift-tables,106.5
 2026-12-21,lift-tables,106.5
+2026-12-22,lift-tables,106.5
 2026-11-29,motorcycle-lifts,100.0
 2026-11-30,motorcycle-lifts,100.0
 2026-12-01,motorcycle-lifts,101.3
@@ -252,6 +262,7 @@ date,category,index
 2026-12-19,motorcycle-lifts,109.7
 2026-12-20,motorcycle-lifts,109.7
 2026-12-21,motorcycle-lifts,109.7
+2026-12-22,motorcycle-lifts,109.7
 2026-11-29,oscillating-tool-blades,100.0
 2026-11-30,oscillating-tool-blades,102.4
 2026-12-01,oscillating-tool-blades,102.4
@@ -275,6 +286,7 @@ date,category,index
 2026-12-19,oscillating-tool-blades,103.9
 2026-12-20,oscillating-tool-blades,103.9
 2026-12-21,oscillating-tool-blades,103.9
+2026-12-22,oscillating-tool-blades,103.9
 2026-11-29,pressure-washers,100.0
 2026-11-30,pressure-washers,100.0
 2026-12-01,pressure-washers,101.8
@@ -298,6 +310,7 @@ date,category,index
 2026-12-19,pressure-washers,105.1
 2026-12-20,pressure-washers,105.1
 2026-12-21,pressure-washers,105.1
+2026-12-22,pressure-washers,105.1
 2026-11-29,shop-presses,100.0
 2026-11-30,shop-presses,100.0
 2026-12-01,shop-presses,104.5
@@ -321,6 +334,7 @@ date,category,index
 2026-12-19,shop-presses,106.2
 2026-12-20,shop-presses,106.2
 2026-12-21,shop-presses,106.2
+2026-12-22,shop-presses,106.2
 2026-11-29,welders,100.0
 2026-11-30,welders,101.8
 2026-12-01,welders,103.6
@@ -344,6 +358,7 @@ date,category,index
 2026-12-19,welders,105.2
 2026-12-20,welders,105.5
 2026-12-21,welders,105.5
+2026-12-22,welders,105.5
 2026-11-29,winches,100.0
 2026-11-30,winches,100.0
 2026-12-01,winches,100.0
@@ -367,3 +382,4 @@ date,category,index
 2026-12-19,winches,101.5
 2026-12-20,winches,101.5
 2026-12-21,winches,101.5
+2026-12-22,winches,101.5

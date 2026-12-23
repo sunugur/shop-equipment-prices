@@ -22,6 +22,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,air-compressors,36,97.90,722.40
 2026-12-20,air-compressors,35,97.90,729.90
 2026-12-21,air-compressors,34,97.90,739.94
+2026-12-22,air-compressors,36,97.90,722.40
 2026-11-29,bottle-jacks,18,27.90,39.40
 2026-11-30,bottle-jacks,18,27.90,39.40
 2026-12-01,bottle-jacks,18,27.90,39.40
@@ -45,6 +46,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,bottle-jacks,22,17.99,41.40
 2026-12-20,bottle-jacks,22,17.99,41.40
 2026-12-21,bottle-jacks,23,17.99,42.90
+2026-12-22,bottle-jacks,23,17.99,42.90
 2026-11-29,car-lifts,7,799.90,1499.90
 2026-11-30,car-lifts,7,799.90,1499.90
 2026-12-01,car-lifts,7,799.90,1499.90
@@ -68,6 +70,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,car-lifts,6,899.90,1589.90
 2026-12-20,car-lifts,7,799.90,1499.90
 2026-12-21,car-lifts,7,799.90,1499.90
+2026-12-22,car-lifts,7,799.90,1499.90
 2026-11-29,chain-hoists,25,38.90,58.41
 2026-11-30,chain-hoists,26,38.90,59.31
 2026-12-01,chain-hoists,26,38.90,59.31
@@ -91,6 +94,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,chain-hoists,26,38.90,58.90
 2026-12-20,chain-hoists,26,38.90,58.90
 2026-12-21,chain-hoists,26,38.90,58.90
+2026-12-22,chain-hoists,26,38.90,58.90
 2026-11-29,electric-hoists,30,70.47,183.90
 2026-11-30,electric-hoists,27,70.47,193.90
 2026-12-01,electric-hoists,24,70.47,202.90
@@ -114,6 +118,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,electric-hoists,31,82.90,173.90
 2026-12-20,electric-hoists,31,82.90,173.90
 2026-12-21,electric-hoists,31,82.90,173.90
+2026-12-22,electric-hoists,32,82.90,166.90
 2026-11-29,floor-jacks,18,36.99,147.89
 2026-11-30,floor-jacks,18,36.99,147.89
 2026-12-01,floor-jacks,19,36.99,155.47
@@ -137,6 +142,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,floor-jacks,19,49.90,159.90
 2026-12-20,floor-jacks,18,49.90,157.90
 2026-12-21,floor-jacks,18,49.90,157.90
+2026-12-22,floor-jacks,18,49.90,157.90
 2026-11-29,generators,5,473.90,959.90
 2026-11-30,generators,5,473.90,959.90
 2026-12-01,generators,5,473.90,959.90
@@ -160,6 +166,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,generators,6,473.90,764.90
 2026-12-20,generators,6,473.90,764.90
 2026-12-21,generators,6,473.90,764.90
+2026-12-22,generators,6,473.90,764.90
 2026-11-29,ice-makers,42,159.21,762.90
 2026-11-30,ice-makers,41,159.21,785.90
 2026-12-01,ice-makers,42,159.21,796.46
@@ -183,6 +190,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,ice-makers,57,171.99,714.99
 2026-12-20,ice-makers,56,171.99,719.94
 2026-12-21,ice-makers,56,171.99,719.94
+2026-12-22,ice-makers,46,171.99,792.90
 2026-11-29,lift-tables,17,183.52,359.90
 2026-11-30,lift-tables,17,183.52,359.90
 2026-12-01,lift-tables,17,183.52,359.90
@@ -206,6 +214,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,lift-tables,14,215.90,369.90
 2026-12-20,lift-tables,11,239.90,375.90
 2026-12-21,lift-tables,10,239.90,377.40
+2026-12-22,lift-tables,9,239.90,378.90
 2026-11-29,motorcycle-lifts,13,48.37,110.42
 2026-11-30,motorcycle-lifts,13,48.37,110.42
 2026-12-01,motorcycle-lifts,13,48.37,110.42
@@ -229,6 +238,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,motorcycle-lifts,12,59.90,104.40
 2026-12-20,motorcycle-lifts,12,59.90,104.40
 2026-12-21,motorcycle-lifts,12,59.90,104.40
+2026-12-22,motorcycle-lifts,12,59.90,104.40
 2026-11-29,oscillating-tool-blades,8,22.90,25.40
 2026-11-30,oscillating-tool-blades,8,22.90,25.40
 2026-12-01,oscillating-tool-blades,8,22.90,25.40
@@ -252,6 +262,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,oscillating-tool-blades,28,16.95,26.92
 2026-12-20,oscillating-tool-blades,28,16.95,26.92
 2026-12-21,oscillating-tool-blades,28,16.95,26.92
+2026-12-22,oscillating-tool-blades,28,16.95,26.92
 2026-11-29,pressure-washers,11,77.82,118.90
 2026-11-30,pressure-washers,11,77.82,118.90
 2026-12-01,pressure-washers,11,94.90,118.90
@@ -275,6 +286,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,pressure-washers,13,94.90,269.90
 2026-12-20,pressure-washers,13,94.90,269.90
 2026-12-21,pressure-washers,13,94.90,269.90
+2026-12-22,pressure-washers,14,94.90,197.90
 2026-11-29,shop-presses,11,109.90,579.90
 2026-11-30,shop-presses,11,109.90,579.90
 2026-12-01,shop-presses,11,109.90,579.90
@@ -298,6 +310,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,shop-presses,10,109.90,579.90
 2026-12-20,shop-presses,10,109.90,579.90
 2026-12-21,shop-presses,10,109.90,579.90
+2026-12-22,shop-presses,10,109.90,579.90
 2026-11-29,welders,16,67.41,116.40
 2026-11-30,welders,15,67.90,119.90
 2026-12-01,welders,13,67.90,119.90
@@ -321,6 +334,7 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,welders,37,67.90,189.99
 2026-12-20,welders,35,67.90,189.99
 2026-12-21,welders,34,67.90,194.99
+2026-12-22,welders,37,74.90,199.99
 2026-11-29,winches,15,86.90,279.90
 2026-11-30,winches,14,86.90,261.03
 2026-12-01,winches,15,86.90,279.90
@@ -344,3 +358,4 @@ date,category,models,lowest_usd,median_usd
 2026-12-19,winches,20,72.90,279.90
 2026-12-20,winches,20,72.90,279.90
 2026-12-21,winches,20,72.90,279.90
+2026-12-22,winches,20,72.90,279.90
